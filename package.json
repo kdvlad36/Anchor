@@ -1,0 +1,19 @@
+{
+    "name": "anchor-generator",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "Генератор контекстных токенов-якорей для JS/Go проектов",
+    "main": "anchor-generator.js",
+    "bin": {
+      "anchor-gen": "./anchor-generator.js"
+    },
+    "scripts": {
+      "generate": "node anchor-generator.js"
+    },
+    "dependencies": {
+      "glob": "^8.1.0"
+    },
+    "keywords": ["anchors", "code-navigation", "ai-agent", "documentation"],
+    "author": "Vladislav Kolupaev",
+    "license": "MIT"
+  }
